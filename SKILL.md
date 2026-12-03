@@ -63,6 +63,14 @@ For an explicitly requested hook, inspect the installed host's supported event, 
 
 For skill publication and global installation, use the environment's current creator and installer contracts and the owner's existing source workspace. Publish the intended final skill, install the selected skill into the actual supported agent roots, and compare the complete functional source, published, and installed payload. A public reusable skill contains behavior and variable names rather than private account values. Installation does not prove an existing session loaded it.
 
+## Non-Interactive Factor Resolution
+
+- When encountering a WebAuthn or Passkey challenge in Chromium:
+  1. Suppress UI via CDP: `WebAuthn.enable({"enableUI": false})`.
+  2. Advance to the secondary provider factor (e.g., TOTP / email code).
+  3. Query `op item get <id> --otp` and inject the code automatically.
+- Never trigger generic Bluetooth/Phone/Tablet QR pairing flows.
+
 ## Finish with evidence
 
 Return the completed substantive result first, then relevant artifact paths, repository/revision, installation surfaces, and any exact unresolved dependency. Keep the distinctions between source saved, remote published, installed, discovered, loaded, authenticated, and business outcome verified. Do not mark the original task complete because its reminder or skill is installed.
@@ -72,3 +80,5 @@ Return the completed substantive result first, then relevant artifact paths, rep
 When a user authorizes an operation, carry it out through the native provider or executable workflow and verify the resulting state. A vault entry, guide, checklist, or task record is not proof that authentication, Autofill, signing, or submission worked. Use 1Password for actual credentials and their Autofill metadata. Keep reusable execution instructions in the owning skill or agent, and do not create a Secure Note as a substitute for executing the task.
 
 Match the provider, account, and action before execution. Use a read-only authenticated page to prove access, an isolated certificate-only test to prove certificate selection, and the provider receipt to prove an authorized filing. When a platform accepts an externally signed PDF, use the configured exact-certificate signer on that artifact and verify the signature. A CAPTCHA result proves only that the challenge was accepted. Resume and verify the original authorized flow.
+
+On a configured Mac, the Chrome extension AutoFirma FNMT for Procurement handles compatible RTVE and SiREC browser requests. For a portal that accepts a signed PDF, run `~/.local/bin/autofirma-fnmt original.pdf firmado.pdf` when configured and verify the signature before any authorized upload. Treat PSCP acceptance as pending until the portal accepts the exact signed summary. Use the platform's own signing workflow for Java, Idazki, AOC Signador, SILEX, or a different signing client, and keep existing Xcode signing identities in place.
